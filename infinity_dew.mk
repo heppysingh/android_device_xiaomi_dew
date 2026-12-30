@@ -15,12 +15,12 @@ $(call inherit-product, device/xiaomi/dew/device.mk)
 WITH_ADB_INSECURE := true
 
 # Inherit some common LineageOS stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
 PRODUCT_SYSTEM_PROPERTIES += \
     persist.sys.usb.config=adb
 
-PRODUCT_NAME := lineage_dew
+PRODUCT_NAME := infinity_dew
 PRODUCT_DEVICE := dew
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
@@ -31,3 +31,6 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="missi-user 16 BP2A.250605.031.A3 OS3.0.307.0.WBNMIXM release-keys" \
     BuildFingerprint=Xiaomi/dew/missi:16/BP2A.250605.031.A3/OS3.0.307.0.WBNMIXM:user/release-keys
+WITH_GAPPS := true
+TARGET_SUPPORTS_BLUR := true
+INFINITY_MAINTAINER := heppysingh
